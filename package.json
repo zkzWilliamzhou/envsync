@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/envsync",
+  "name": "@zkz-william/envsync",
   "version": "0.1.0",
   "description": "envsync - Advanced developer tool",
   "main": "dist/index.js",

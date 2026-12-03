@@ -1,5 +1,7 @@
 # envsync
 
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/envsync` is released.
+
 **envsync - Advanced developer tool.**
 
 ## Description
@@ -15,9 +17,9 @@ envsync is a professional developer tool providing advanced functionality.
 ## Installation
 
 ```bash
-pip install envsync
+pip install "git+https://github.com/zkzWilliamzhou/envsync.git"
 # or
-npm install envsync
+npm installNone github:zkzWilliamzhou/envsync
 ```
 
 ## Usage
